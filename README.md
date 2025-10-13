@@ -65,15 +65,15 @@ I am pursuing a specialization in Cyber Security and aim to grow into roles such
 
 ## 🔧 Projects (short descriptions)
 
-- **DNS Record Enumeration Tool** — Python tool to enumerate A/AAAA/CNAME/MX/TXT/SOA records for reconnaissance and asset discovery. <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool">Repo</a>  
-- **Hash Cracker** — Multithreaded hash testing utility supporting wordlist and brute-force modes for defensive research. <a href="https://github.com/VedaantWadhwa/Hash-Cracker">Repo</a>  
-- **Network Scanner** — Scapy-based LAN discovery utility that reports live hosts (IP/MAC) and optional hostname resolution. <a href="https://github.com/VedaantWadhwa/Network-Scanner">Repo</a>  
-- **Port Scanner** — Concurrent TCP port scanner with banner grabbing and progress reporting for authorized testing. <a href="https://github.com/VedaantWadhwa/Port-Scanner">Repo</a>  
-- **SSH Cracker** — Controlled credential-testing utility for validating password policies on lab systems (rate-limited and safe-use). <a href="https://github.com/VedaantWadhwa/SSH-Cracker">Repo</a>  
-- **Subdomain Enumeration Tool** — Aggregates bruteforce, certificate transparency, and public sources to discover subdomains in authorized assessments. <a href="https://github.com/VedaantWadhwa/Subdomain-Enumeration-Tool">Repo</a>  
-- **Security Audit: Botium Toys** — Full security audit of a fictional company including reconnaissance, vulnerability identification and recommended mitigations. <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Repo</a>  
-- **Incident Report Analysis: Multimedia Corporation** — Analyzed a simulated security incident, compiled findings, and prepared remediation steps and incident timeline. <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Repo</a>  
-- **Vulnerability Assessment Report** — Documented vulnerability assessment with CVE mapping, risk scoring and prioritized fixes for a sample application. <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Repo</a>
+- **DNS Record Enumeration Tool** — Python tool to enumerate A/AAAA/CNAME/MX/TXT/SOA records for reconnaissance and asset discovery. 
+- **Hash Cracker** — Multithreaded hash testing utility supporting wordlist and brute-force modes for defensive research.   
+- **Network Scanner** — Scapy-based LAN discovery utility that reports live hosts (IP/MAC) and optional hostname resolution. 
+- **Port Scanner** — Concurrent TCP port scanner with banner grabbing and progress reporting for authorized testing. 
+- **SSH Cracker** — Controlled credential-testing utility for validating password policies on lab systems (rate-limited and safe-use). 
+- **Subdomain Enumeration Tool** — Aggregates bruteforce, certificate transparency, and public sources to discover subdomains in authorized assessments.  
+- **Security Audit: Botium Toys** — Full security audit of a fictional company including reconnaissance, vulnerability identification and recommended mitigations. 
+- **Incident Report Analysis: Multimedia Corporation** — Analyzed a simulated security incident, compiled findings, and prepared remediation steps and incident timeline.   
+- **Vulnerability Assessment Report** — Documented vulnerability assessment with CVE mapping, risk scoring and prioritized fixes for a sample application.
 
 ---
 
