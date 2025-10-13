@@ -18,7 +18,7 @@ I am pursuing a specialization in Cyber Security and aim to grow into roles such
 | Cybersecurity Auditing | <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Security Audit: Botium Toys</a> |
 | Incident Report Analysis | <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Incident Report: Multimedia Corporation</a> |
 | Vulnerability Assessment | <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Vulnerability Assessment Report</a> |
-| DNS Record Enumeration | <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool">DNS Record Enumeration Tool</a> |
+| DNS Record Enumeration | <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool/blob/4aa17aa92913ae62f2b5f2bbb87ea80610a402e5/README.md">DNS Record Enumeration Tool</a> |
 | Subdomain Enumeration | <a href="https://github.com/VedaantWadhwa/Subdomain-Enumeration-Tool">Subdomain Enumeration Tool</a> |
 | Password & Hash Testing | <a href="https://github.com/VedaantWadhwa/Hash-Cracker">Hash Cracker</a> |
 | Network & Port Scanning | <a href="https://github.com/VedaantWadhwa/Network-Scanner">Network Scanner</a> / <a href="https://github.com/VedaantWadhwa/Port-Scanner">Port Scanner</a> |
