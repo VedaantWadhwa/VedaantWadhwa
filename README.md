@@ -20,9 +20,9 @@ I am pursuing a specialization in Cyber Security and aim to grow into roles such
 | Vulnerability Assessment | <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Vulnerability Assessment Report</a> |
 | DNS Record Enumeration | <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool/blob/4aa17aa92913ae62f2b5f2bbb87ea80610a402e5/README.md">DNS Record Enumeration Tool</a> |
 | Subdomain Enumeration | <a href="https://github.com/VedaantWadhwa/Subdomain-Enumeration-Tool/blob/1f5150be05d19c7860aabb74a7c98534cbbce6a4/README.md">Subdomain Enumeration Tool</a> |
-| Password & Hash Testing | <a href="https://github.com/VedaantWadhwa/Hash-Cracker">Hash Cracker</a> |
-| Network & Port Scanning | <a href="https://github.com/VedaantWadhwa/Network-Scanner">Network Scanner</a> / <a href="https://github.com/VedaantWadhwa/Port-Scanner">Port Scanner</a> |
-| SSH Testing | <a href="https://github.com/VedaantWadhwa/SSH-Cracker">SSH Cracker</a> |
+| Password & Hash Cracker | <a href="https://github.com/VedaantWadhwa/PASSWORD-HASH-CRACKER/blob/322d112be384dfea6fd524f541af6c00458bf4df/README.md">Hash Cracker</a> |
+| Network & Port Scanner | <a href="https://github.com/VedaantWadhwa/Network-Scanner/blob/560505148adbca3b614e12898f95b9b2c71b7aad/README.md">Network Scanner</a> / <a href="https://github.com/VedaantWadhwa/Port-Scanner/blob/84f3529702c805a9234a81a5d7be15f37accd472/README.md">Port Scanner</a> |
+| SSH Scanner | <a href="https://github.com/VedaantWadhwa/SSH-Cracker/blob/e47934c4a28bf5c8510c44d6dcd516f65bc09b3e/README.md">SSH Cracker</a> |
 
 ---
 
