@@ -55,6 +55,7 @@ I am pursuing a specialization in Cyber Security and aim to grow into roles such
 <div>
 <img src="https://img.shields.io/badge/-Google_Cybersecurity_Certificate-34A853?&style=for-the-badge&logo=Google&logoColor=white" />
 <img src="https://img.shields.io/badge/-EC_Council_ECSS-E11837?&style=for-the-badge&logo=EC-Council&logoColor=white" />
+<img src="https://img.shields.io/badge/-Wireshark%3A_Packet_Analysis_and_Ethical_Hacking-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/-Complete_Ethical_Hacking_from_Scratch-000000?&style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/-Networking_Fundamentals-0A66C2?&style=for-the-badge&logo=computer&logoColor=white" />
 <img src="https://img.shields.io/badge/-100_Days_of_Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
