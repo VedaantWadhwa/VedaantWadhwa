@@ -1,57 +1,95 @@
-# Hello, I'm VEDAANT
-<a href="https://linkedin.com/vedaant-wadhwa"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# Hello, I'm Vedaant Wadhwa 👋  
+<a href="https://linkedin.com/in/vedaant-wadhwa"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+A cybersecurity enthusiast with hands-on experience in OSINT, network reconnaissance, and security tooling. I build practical security tools, perform authorized assessments, and enjoy solving complex security problems.
 
-## Objective
+---
 
-As a passionate cybersecurity enthusiast, my journey through BCA and MCA has driven my interest in the field of cybersecurity. I am eager to apply my skills and knowledge in a professional setting, with a focus on becoming a Tier 1 Security Analyst or Penetration Tester at a leading company. My goal is to contribute to securing digital environments by identifying vulnerabilities, enhancing system defenses, and continuously learning to stay ahead in this dynamic industry.
+## 🎯 Objective
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+I am pursuing a specialization in Cyber Security and aim to grow into roles such as **Tier 1 Security Analyst** or **Penetration Tester**. I focus on vulnerability discovery, secure automation with Python, and practical defensive/offensive techniques while following responsible disclosure and ethical guidelines.
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| Cybersecurity Auditing         | <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Security Audit:Fictional Company(BOTIUM TOYS) </a>|
-| Cybersecurity Incident Report Analysis | <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Incident report analysis:Fictional Company(MULTI MEDIA COOPERATION) </a>|
-| Cybersecurity Vulnerability Assessment Report         | <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git"> Vulnerability Assessment Report|
-| none     | none|
-| none                 | none|
-| none | none|
+---
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+## 🛠️ Skills & Projects
 
-### Network
+| Skill | Associated Project |
+|--------------------------------|---------------------------------------------|
+| Cybersecurity Auditing | <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Security Audit: Botium Toys</a> |
+| Incident Report Analysis | <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Incident Report: Multimedia Corporation</a> |
+| Vulnerability Assessment | <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Vulnerability Assessment Report</a> |
+| DNS Record Enumeration | <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool">DNS Record Enumeration Tool</a> |
+| Subdomain Enumeration | <a href="https://github.com/VedaantWadhwa/Subdomain-Enumeration-Tool">Subdomain Enumeration Tool</a> |
+| Password & Hash Testing | <a href="https://github.com/VedaantWadhwa/Hash-Cracker">Hash Cracker</a> |
+| Network & Port Scanning | <a href="https://github.com/VedaantWadhwa/Network-Scanner">Network Scanner</a> / <a href="https://github.com/VedaantWadhwa/Port-Scanner">Port Scanner</a> |
+| SSH Testing | <a href="https://github.com/VedaantWadhwa/SSH-Cracker">SSH Cracker</a> |
+
+---
+
+## ⚙️ Tools
+
+### Network & Recon
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Nmap-2C2D72?&style=for-the-badge&logo=Nmap&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Subfinder-000000?&style=for-the-badge&logo=github&logoColor=white" />
 </div>
 
-### Endpoint
+### Pentesting & Automation
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Burp_Suite-FF6C37?&style=for-the-badge&logo=PortSwigger&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Metasploit-00599C?&style=for-the-badge&logo=metasploit&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
-### SIEM
+### OSINT & Recon Data
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Google_Dorks-4285F4?&style=for-the-badge&logo=google&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Certificate_Transparency-2ECC71?&style=for-the-badge&logo=ssl&logoColor=white" />
 </div>
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+---
+
+## 🧠 Certifications
+
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/-Google_Cybersecurity_Certificate-34A853?&style=for-the-badge&logo=Google&logoColor=white" />
+<img src="https://img.shields.io/badge/-EC_Council_ECSS-E11837?&style=for-the-badge&logo=EC-Council&logoColor=white" />
+<img src="https://img.shields.io/badge/-Complete_Ethical_Hacking_from_Scratch-000000?&style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/-Networking_Fundamentals-0A66C2?&style=for-the-badge&logo=computer&logoColor=white" />
+<img src="https://img.shields.io/badge/-100_Days_of_Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
-## Projects
-- <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Security Audit:Fictional Company(BOTIUM TOYS) </a>
+---
 
+## 🔧 Projects (short descriptions)
+
+- **DNS Record Enumeration Tool** — Python tool to enumerate A/AAAA/CNAME/MX/TXT/SOA records for reconnaissance and asset discovery. <a href="https://github.com/VedaantWadhwa/DNS-Record-Enumeration-Tool">Repo</a>  
+- **Hash Cracker** — Multithreaded hash testing utility supporting wordlist and brute-force modes for defensive research. <a href="https://github.com/VedaantWadhwa/Hash-Cracker">Repo</a>  
+- **Network Scanner** — Scapy-based LAN discovery utility that reports live hosts (IP/MAC) and optional hostname resolution. <a href="https://github.com/VedaantWadhwa/Network-Scanner">Repo</a>  
+- **Port Scanner** — Concurrent TCP port scanner with banner grabbing and progress reporting for authorized testing. <a href="https://github.com/VedaantWadhwa/Port-Scanner">Repo</a>  
+- **SSH Cracker** — Controlled credential-testing utility for validating password policies on lab systems (rate-limited and safe-use). <a href="https://github.com/VedaantWadhwa/SSH-Cracker">Repo</a>  
+- **Subdomain Enumeration Tool** — Aggregates bruteforce, certificate transparency, and public sources to discover subdomains in authorized assessments. <a href="https://github.com/VedaantWadhwa/Subdomain-Enumeration-Tool">Repo</a>  
+- **Security Audit: Botium Toys** — Full security audit of a fictional company including reconnaissance, vulnerability identification and recommended mitigations. <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Repo</a>  
+- **Incident Report Analysis: Multimedia Corporation** — Analyzed a simulated security incident, compiled findings, and prepared remediation steps and incident timeline. <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Repo</a>  
+- **Vulnerability Assessment Report** — Documented vulnerability assessment with CVE mapping, risk scoring and prioritized fixes for a sample application. <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Repo</a>
+
+---
+
+## 🏆 Awards & Leadership
+
+- Vice Chair — UNEP, PRAYAS MUN 2025  
+- Vice Chair — UNHRC, JPHS MUN 2025  
+- Vice Chair — UNSC, AUS MUN  
+- Coordinator — CyberNetCAMS (Cyber Security Club)  
+- Active contributor — Red Hat Student Community
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/vedaant-wadhwa-171b1b313/  
+- GitHub: https://github.com/VedaantWadhwa  
+- Email: `vedaantwadhwa126@gmail.com`
+
+---
