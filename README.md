@@ -15,7 +15,7 @@ I am pursuing a specialization in Cyber Security and aim to grow into roles such
 
 | Skill | Associated Project |
 |--------------------------------|---------------------------------------------|
-| CyberGuard | <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">CyberGuard</a> |
+| CyberGuard | <a href="https://github.com/VedaantWadhwa/CYBERGUARD-.git">CyberGuard</a> |
 | Cybersecurity Auditing | <a href="https://github.com/VedaantWadhwa/FictionalComp-Security-Audit/tree/main">Security Audit: Botium Toys</a> |
 | Incident Report Analysis | <a href="https://github.com/VedaantWadhwa/FictionalComp-Incident-Report-Analysis/tree/main">Incident Report: Multimedia Corporation</a> |
 | Vulnerability Assessment | <a href="https://github.com/VedaantWadhwa/FictionalComp-Vulnerability-Assessment-Report.git">Vulnerability Assessment Report</a> |
